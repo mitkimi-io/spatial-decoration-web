@@ -25,8 +25,8 @@ const FEATURES = [
   },
   {
     icon: Palette,
-    title: "五套精选主题",
-    description: "默认、万花筒、心动、梦幻、星际轨道，每套含循环背景与环境音乐。",
+    title: "主题",
+    description: "内置 Mega Lines、光晕与光棱镜，含循环视频背景与环境音乐。",
   },
   {
     icon: Music2,
@@ -46,7 +46,7 @@ const FEATURES = [
   {
     icon: Download,
     title: "在线更新主题",
-    description: "支持远程下载与更新主题包，持续扩展氛围选择。",
+    description: "支持远程下载与更新主题包。",
   },
 ];
 

@@ -42,7 +42,7 @@ export default function PreviewSection() {
               </div>
             </div>
             <p className="mt-8 rounded-2xl border border-border bg-card px-4 py-3 text-sm text-muted">
-              按遥控器确认键打开设置 · 可切换主题与音量
+              按遥控器确认键打开设置 · 可调节音量
             </p>
           </ScrollReveal>
 
