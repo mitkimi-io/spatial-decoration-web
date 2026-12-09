@@ -1,0 +1,112 @@
+{
+  "id": "d5a82df5-74ac-4ea8-ba5f-d81484e80d08",
+  "version": 7,
+  "name": {
+    "en": "Halo",
+    "zh": "光晕"
+  },
+  "slogan": {
+    "en": "A soft ring of light for everyday screens.",
+    "zh": "日常屏幕上的一圈柔光。"
+  },
+  "cover": "cover.png",
+  "defaults": {
+    "foregroundStyleId": "default",
+    "musicPlaylistId": "ambient"
+  },
+  "foregroundStyles": [
+    {
+      "id": "default",
+      "label": "Default",
+      "labelZh": "默认"
+    }
+  ],
+  "background": [
+    {
+      "id": "1e8516c0-4702-4f7f-9855-c49338b23d6c",
+      "type": "video",
+      "file": "background/video/1e8516c0-4702-4f7f-9855-c49338b23d6c.mp4"
+    }
+  ],
+  "render": [
+    {
+      "anchor": "center",
+      "inset": {
+        "start": 64,
+        "top": 64,
+        "end": 64,
+        "bottom": 64
+      },
+      "time": {
+        "fontSizeSp": 96,
+        "color": "#FFFFFFFF",
+        "fontWeight": "light"
+      },
+      "date": {
+        "fontSizeSp": 16,
+        "color": "#FFFFFFFF",
+        "fontWeight": "normal"
+      },
+      "weather": {
+        "fontSizeSp": 22,
+        "color": "#FFFFFFFF",
+        "iconSizeDp": 28
+      },
+      "nowPlaying": {
+        "titleFontSizeSp": 14,
+        "artistFontSizeSp": 11,
+        "titleColor": "#FFFFFFFF",
+        "artistColor": "#ADFFFFFF"
+      }
+    }
+  ],
+  "playlists": [
+    {
+      "id": "ambient",
+      "label": "Ambient",
+      "labelZh": "环境音乐",
+      "tracks": [
+        {
+          "file": "music/ambient/AK,Faodail - All Equal.mp3",
+          "title": "All Equal",
+          "artist": "AK, Faodail"
+        },
+        {
+          "file": "music/ambient/Circuit Sounds - Dust.mp3",
+          "title": "Dust",
+          "artist": "Circuit Sounds"
+        },
+        {
+          "file": "music/ambient/Circuit Sounds - Morning Coffee.mp3",
+          "title": "Morning Coffee",
+          "artist": "Circuit Sounds"
+        },
+        {
+          "file": "music/ambient/Greg Foat,Gigi Masin - Dolphin.mp3",
+          "title": "Dolphin",
+          "artist": "Greg Foat, Gigi Masin"
+        },
+        {
+          "file": "music/ambient/Khotin - Water Soaked In Forever.mp3",
+          "title": "Water Soaked In Forever",
+          "artist": "Khotin"
+        },
+        {
+          "file": "music/ambient/Michael FK - Ember.mp3",
+          "title": "Ember",
+          "artist": "Michael FK"
+        },
+        {
+          "file": "music/ambient/Michael FK - Vacuum.mp3",
+          "title": "Vacuum",
+          "artist": "Michael FK"
+        },
+        {
+          "file": "music/ambient/Michael FK,Faodail - Interference (feat. Faodail).mp3",
+          "title": "Interference (feat. Faodail)",
+          "artist": "Michael FK, Faodail"
+        }
+      ]
+    }
+  ]
+}

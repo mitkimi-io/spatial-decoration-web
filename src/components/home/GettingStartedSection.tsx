@@ -17,8 +17,8 @@ const STEPS = [
   },
   {
     icon: Tv,
-    title: "选择主题包",
-    description: "打开应用，挑选喜欢的主题包与音量设置。",
+    title: "使用内置主题",
+    description: "打开应用即可使用 Mega Lines、光晕与光棱镜，并按需要调节音量。",
   },
   {
     icon: Settings,

@@ -20,6 +20,9 @@
 # production
 /build
 
+# theme package archives (distributed via GitHub Releases)
+/public/api/themes/packages/*.zip
+
 # misc
 .DS_Store
 *.pem

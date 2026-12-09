@@ -1,0 +1,134 @@
+{
+  "id": "d33579ab-9bff-468d-9481-d9564478e61d",
+  "version": 8,
+  "name": {
+    "en": "Mega Lines",
+    "zh": "Mega Lines"
+  },
+  "slogan": {
+    "en": "Quiet time for everyday screens.",
+    "zh": "日常屏幕上的安静时光。"
+  },
+  "cover": "cover.png",
+  "defaults": {
+    "foregroundStyleId": "default",
+    "musicPlaylistId": "ambient"
+  },
+  "foregroundStyles": [
+    {
+      "id": "default",
+      "label": "Default",
+      "labelZh": "默认"
+    }
+  ],
+  "background": [
+    {
+      "id": "1db9674b-5996-440a-beaf-1ed5a8e19cad",
+      "type": "video",
+      "file": "background/video/1db9674b-5996-440a-beaf-1ed5a8e19cad.mp4"
+    },
+    {
+      "id": "9dcdfce8-0dc8-4154-a4a7-c1e17aab81de",
+      "type": "video",
+      "file": "background/video/9dcdfce8-0dc8-4154-a4a7-c1e17aab81de.mp4"
+    }
+  ],
+  "render": [
+    {
+      "anchor": "topStart",
+      "inset": { "start": 64, "top": 64, "end": 64, "bottom": 64 },
+      "time": { "fontSizeSp": 48, "color": "#FFFFFFFF", "fontWeight": "light" },
+      "date": { "fontSizeSp": 16, "color": "#FFFFFFFF", "fontWeight": "normal" },
+      "weather": { "fontSizeSp": 22, "color": "#FFFFFFFF", "iconSizeDp": 28 },
+      "nowPlaying": {
+        "titleFontSizeSp": 14,
+        "artistFontSizeSp": 11,
+        "titleColor": "#FFFFFFFF",
+        "artistColor": "#ADFFFFFF"
+      }
+    },
+    {
+      "anchor": "bottomStart",
+      "inset": { "start": 64, "top": 64, "end": 64, "bottom": 64 },
+      "time": { "fontSizeSp": 48, "color": "#FFFFFFFF", "fontWeight": "light" },
+      "date": { "fontSizeSp": 16, "color": "#FFFFFFFF", "fontWeight": "normal" },
+      "weather": { "fontSizeSp": 22, "color": "#FFFFFFFF", "iconSizeDp": 28 },
+      "nowPlaying": {
+        "titleFontSizeSp": 14,
+        "artistFontSizeSp": 11,
+        "titleColor": "#FFFFFFFF",
+        "artistColor": "#ADFFFFFF"
+      }
+    },
+    {
+      "anchor": "topEnd",
+      "inset": { "start": 64, "top": 64, "end": 64, "bottom": 64 },
+      "time": { "fontSizeSp": 48, "color": "#FFFFFFFF", "fontWeight": "light" },
+      "date": { "fontSizeSp": 16, "color": "#FFFFFFFF", "fontWeight": "normal" },
+      "weather": { "fontSizeSp": 22, "color": "#FFFFFFFF", "iconSizeDp": 28 },
+      "nowPlaying": {
+        "titleFontSizeSp": 14,
+        "artistFontSizeSp": 11,
+        "titleColor": "#FFFFFFFF",
+        "artistColor": "#ADFFFFFF"
+      }
+    },
+    {
+      "anchor": "bottomEnd",
+      "inset": { "start": 64, "top": 64, "end": 64, "bottom": 64 },
+      "time": { "fontSizeSp": 48, "color": "#FFFFFFFF", "fontWeight": "light" },
+      "date": { "fontSizeSp": 16, "color": "#FFFFFFFF", "fontWeight": "normal" },
+      "weather": { "fontSizeSp": 22, "color": "#FFFFFFFF", "iconSizeDp": 28 },
+      "nowPlaying": {
+        "titleFontSizeSp": 14,
+        "artistFontSizeSp": 11,
+        "titleColor": "#FFFFFFFF",
+        "artistColor": "#ADFFFFFF"
+      }
+    }
+  ],
+  "playlists": [
+    {
+      "id": "ambient",
+      "label": "Ambient",
+      "labelZh": "环境音乐",
+      "tracks": [
+        {
+          "file": "music/ambient/Faodail - Dorcha.mp3",
+          "title": "Dorcha",
+          "artist": "Faodail"
+        },
+        {
+          "file": "music/ambient/Faodail - Entangled.mp3",
+          "title": "Entangled",
+          "artist": "Faodail"
+        },
+        {
+          "file": "music/ambient/Faodail - Fairweather.mp3",
+          "title": "Fairweather",
+          "artist": "Faodail"
+        },
+        {
+          "file": "music/ambient/Faodail - Plumeria.mp3",
+          "title": "Plumeria",
+          "artist": "Faodail"
+        },
+        {
+          "file": "music/ambient/Greg Foat,Gigi Masin - London Nights.mp3",
+          "title": "London Nights",
+          "artist": "Greg Foat, Gigi Masin"
+        },
+        {
+          "file": "music/ambient/Michael FK - Trust.mp3",
+          "title": "Trust",
+          "artist": "Michael FK"
+        },
+        {
+          "file": "music/ambient/Michael FK,Faodail - Holding Back.mp3",
+          "title": "Holding Back",
+          "artist": "Michael FK, Faodail"
+        }
+      ]
+    }
+  ]
+}

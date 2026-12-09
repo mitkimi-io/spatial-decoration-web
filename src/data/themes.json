@@ -1,91 +1,185 @@
 {
-    "updatedAt": "2026-07-12T08:23:00.000Z",
-    "themes": [
-      {
-        "id": "builtin",
-        "version": 6,
-        "name": { "en": "Default", "zh": "默认" },
-        "description": {
-          "en": "Built-in default theme with looping video background.",
-          "zh": "内置默认主题，循环视频背景。"
-        },
-        "previewUrl": "https://cdn.example.com/spatial-decoration/themes/builtin/cover.png",
-        "downloadUrl": "https://cdn.example.com/spatial-decoration/themes/packages/builtin-v6.zip",
-        "sizeBytes": 56684956,
-        "sha256": "99492e8ba81c506d6be8882cc2fafec4ce68ed725872c2a9301683f1d0fa4fce",
-        "backgroundType": "video",
-        "bundled": true,
-        "trackCount": 4,
-        "sortOrder": 0
+  "updatedAt": "2026-12-09T13:00:00.000Z",
+  "themes": [
+    {
+      "id": "d33579ab-9bff-468d-9481-d9564478e61d",
+      "version": 8,
+      "name": { "en": "Mega Lines", "zh": "Mega Lines" },
+      "slogan": {
+        "en": "Quiet time for everyday screens.",
+        "zh": "日常屏幕上的安静时光。"
       },
-      {
-        "id": "kaleidoscope",
-        "version": 3,
-        "name": { "en": "Kaleidoscope", "zh": "万花筒" },
-        "description": {
-          "en": "Kaleidoscope theme with looping video background.",
-          "zh": "万花筒主题，循环视频背景。"
+      "coverUrl": "https://vt.mitkimi.com/api/themes/d33579ab-9bff-468d-9481-d9564478e61d/cover.png",
+      "posterUrl": "https://vt.mitkimi.com/api/themes/d33579ab-9bff-468d-9481-d9564478e61d/poster.jpg",
+      "downloadUrl": "https://github.com/mitkimi-io/spatial-decoration-web/releases/download/Theme/d33579ab-9bff-468d-9481-d9564478e61d-v8-1080p30.zip",
+      "sizeBytes": 103049132,
+      "sha256": "23b430b2357ad00ecdb73ea6da68e6ba3978ed8c727ed4cf34fcd56f3ee4181b",
+      "variants": [
+        {
+          "id": "avc-1080p30",
+          "label": "1080p · 30 fps",
+          "codec": "avc",
+          "container": "mp4",
+          "width": 1920,
+          "height": 1080,
+          "frameRate": 30,
+          "bitrateKbps": 545,
+          "downloadUrl": "https://github.com/mitkimi-io/spatial-decoration-web/releases/download/Theme/d33579ab-9bff-468d-9481-d9564478e61d-v8-1080p30.zip",
+          "sizeBytes": 103049132,
+          "sha256": "23b430b2357ad00ecdb73ea6da68e6ba3978ed8c727ed4cf34fcd56f3ee4181b"
         },
-        "previewUrl": "https://cdn.example.com/spatial-decoration/themes/kaleidoscope/cover.png",
-        "downloadUrl": "https://cdn.example.com/spatial-decoration/themes/packages/kaleidoscope-v3.zip",
-        "sizeBytes": 45370250,
-        "sha256": "df8c7b1647f5125d974ac65038496943d9074a1b5df9bc9c708b975eb1c037b0",
-        "backgroundType": "video",
-        "bundled": true,
-        "trackCount": 3,
-        "sortOrder": 1
+        {
+          "id": "avc-720p30",
+          "label": "720p · 30 fps",
+          "codec": "avc",
+          "container": "mp4",
+          "width": 1280,
+          "height": 720,
+          "frameRate": 30,
+          "bitrateKbps": 395,
+          "downloadUrl": "https://github.com/mitkimi-io/spatial-decoration-web/releases/download/Theme/d33579ab-9bff-468d-9481-d9564478e61d-v8-720p30.zip",
+          "sizeBytes": 87144723,
+          "sha256": "05c33fdfb6b027bc75c5b461e0f8e1c84ba960518946c3b288be82b5ae48af9b"
+        },
+        {
+          "id": "avc-480p30",
+          "label": "480p · 30 fps",
+          "codec": "avc",
+          "container": "mp4",
+          "width": 854,
+          "height": 480,
+          "frameRate": 30,
+          "bitrateKbps": 180,
+          "downloadUrl": "https://github.com/mitkimi-io/spatial-decoration-web/releases/download/Theme/d33579ab-9bff-468d-9481-d9564478e61d-v8-480p30.zip",
+          "sizeBytes": 78666181,
+          "sha256": "b7db2c5eb707df57ea9d51e85bcfeea791557ed08f1c9f450a5b052bf982f822"
+        }
+      ],
+      "backgroundType": "video",
+      "isPublic": true,
+      "bundled": true,
+      "trackCount": 7,
+      "sortOrder": 0
+    },
+    {
+      "id": "d5a82df5-74ac-4ea8-ba5f-d81484e80d08",
+      "version": 7,
+      "name": { "en": "Halo", "zh": "光晕" },
+      "slogan": {
+        "en": "A soft ring of light for everyday screens.",
+        "zh": "日常屏幕上的一圈柔光。"
       },
-      {
-        "id": "heartbeat",
-        "version": 7,
-        "name": { "en": "Heartbeat", "zh": "心动" },
-        "description": {
-          "en": "Heartbeat theme with looping video background.",
-          "zh": "心动主题，循环视频背景。"
+      "coverUrl": "https://vt.mitkimi.com/api/themes/d5a82df5-74ac-4ea8-ba5f-d81484e80d08/cover.png",
+      "posterUrl": "https://vt.mitkimi.com/api/themes/d5a82df5-74ac-4ea8-ba5f-d81484e80d08/poster.jpg",
+      "downloadUrl": "https://github.com/mitkimi-io/spatial-decoration-web/releases/download/Theme/d5a82df5-74ac-4ea8-ba5f-d81484e80d08-v7-1080p30.zip",
+      "sizeBytes": 86415041,
+      "sha256": "df85680aa7d1594bb3c9eee16f51cc028ad9af3dc723bd9f65bb5ac5d48de617",
+      "variants": [
+        {
+          "id": "avc-4k30",
+          "label": "4K · 30 fps",
+          "codec": "avc",
+          "container": "mp4",
+          "width": 3840,
+          "height": 2160,
+          "frameRate": 30,
+          "bitrateKbps": 1425,
+          "downloadUrl": "https://github.com/mitkimi-io/spatial-decoration-web/releases/download/Theme/d5a82df5-74ac-4ea8-ba5f-d81484e80d08-v7-4k30.zip",
+          "sizeBytes": 125169427,
+          "sha256": "54bf75fae6c6bd84c754e3556eca262f2069f2ff4561f9ccf994515cef888a7a"
         },
-        "previewUrl": "https://cdn.example.com/spatial-decoration/themes/heartbeat/cover.png",
-        "downloadUrl": "https://cdn.example.com/spatial-decoration/themes/packages/heartbeat-v7.zip",
-        "sizeBytes": 35337057,
-        "sha256": "120a4a6df104cab7a2e8d0a7a48d9d3bcbb0308453facb4e84c48a4aaabb7ac7",
-        "backgroundType": "video",
-        "bundled": true,
-        "trackCount": 5,
-        "sortOrder": 2
+        {
+          "id": "avc-1080p30",
+          "label": "1080p · 30 fps",
+          "codec": "avc",
+          "container": "mp4",
+          "width": 1920,
+          "height": 1080,
+          "frameRate": 30,
+          "bitrateKbps": 393,
+          "downloadUrl": "https://github.com/mitkimi-io/spatial-decoration-web/releases/download/Theme/d5a82df5-74ac-4ea8-ba5f-d81484e80d08-v7-1080p30.zip",
+          "sizeBytes": 86415041,
+          "sha256": "df85680aa7d1594bb3c9eee16f51cc028ad9af3dc723bd9f65bb5ac5d48de617"
+        },
+        {
+          "id": "avc-720p30",
+          "label": "720p · 30 fps",
+          "codec": "avc",
+          "container": "mp4",
+          "width": 1280,
+          "height": 720,
+          "frameRate": 30,
+          "bitrateKbps": 238,
+          "downloadUrl": "https://github.com/mitkimi-io/spatial-decoration-web/releases/download/Theme/d5a82df5-74ac-4ea8-ba5f-d81484e80d08-v7-720p30.zip",
+          "sizeBytes": 80553521,
+          "sha256": "7864b65d8aff40e56cbfa3e1b8debb3808f1f714e7b1363d0b4f9ebadc7e5b62"
+        }
+      ],
+      "backgroundType": "video",
+      "isPublic": true,
+      "bundled": true,
+      "trackCount": 8,
+      "sortOrder": 1
+    },
+    {
+      "id": "c03e1e9a-80eb-433a-a37d-f87e0e166177",
+      "version": 2,
+      "name": { "en": "Optical Prism", "zh": "光棱镜" },
+      "slogan": {
+        "en": "A prism of color for everyday screens.",
+        "zh": "日常屏幕上散开的一道彩光。"
       },
-      {
-        "id": "dream",
-        "version": 5,
-        "name": { "en": "Dream", "zh": "梦幻" },
-        "description": {
-          "en": "Dream theme with looping video background.",
-          "zh": "梦幻主题，循环视频背景。"
+      "coverUrl": "https://vt.mitkimi.com/api/themes/c03e1e9a-80eb-433a-a37d-f87e0e166177/cover.png",
+      "posterUrl": "https://vt.mitkimi.com/api/themes/c03e1e9a-80eb-433a-a37d-f87e0e166177/poster.jpg",
+      "downloadUrl": "https://github.com/mitkimi-io/spatial-decoration-web/releases/download/Theme/c03e1e9a-80eb-433a-a37d-f87e0e166177-v2-1080p30.zip",
+      "sizeBytes": 114533775,
+      "sha256": "ba8f355a4e10d84148b454d40377f47bc3d8757a2068c8028b121c4ab5d912ef",
+      "variants": [
+        {
+          "id": "avc-4k30",
+          "label": "4K · 30 fps",
+          "codec": "avc",
+          "container": "mp4",
+          "width": 3840,
+          "height": 2160,
+          "frameRate": 30,
+          "bitrateKbps": 4000,
+          "downloadUrl": "https://github.com/mitkimi-io/spatial-decoration-web/releases/download/Theme/c03e1e9a-80eb-433a-a37d-f87e0e166177-v2-4k30.zip",
+          "sizeBytes": 219210702,
+          "sha256": "e4712774249cc022dfe995a703bdadd55e6b4963d9e6cd7080eea5abac42e6ee"
         },
-        "previewUrl": "https://cdn.example.com/spatial-decoration/themes/dream/cover.png",
-        "downloadUrl": "https://cdn.example.com/spatial-decoration/themes/packages/dream-v5.zip",
-        "sizeBytes": 14911368,
-        "sha256": "6c0e7201aa02f53fdb90f851671d89ee5c3912df77d8b684ffe6a0169aa3ff6e",
-        "backgroundType": "video",
-        "bundled": true,
-        "trackCount": 2,
-        "sortOrder": 3
-      },
-      {
-        "id": "stellar-orbit",
-        "version": 4,
-        "name": { "en": "Stellar Orbit", "zh": "星际轨道" },
-        "description": {
-          "en": "Stellar Orbit theme with looping video background.",
-          "zh": "星际轨道主题，循环视频背景。"
+        {
+          "id": "avc-1080p30",
+          "label": "1080p · 30 fps",
+          "codec": "avc",
+          "container": "mp4",
+          "width": 1920,
+          "height": 1080,
+          "frameRate": 30,
+          "bitrateKbps": 1686,
+          "downloadUrl": "https://github.com/mitkimi-io/spatial-decoration-web/releases/download/Theme/c03e1e9a-80eb-433a-a37d-f87e0e166177-v2-1080p30.zip",
+          "sizeBytes": 114533775,
+          "sha256": "ba8f355a4e10d84148b454d40377f47bc3d8757a2068c8028b121c4ab5d912ef"
         },
-        "previewUrl": "https://cdn.example.com/spatial-decoration/themes/stellar-orbit/cover.png",
-        "downloadUrl": "https://cdn.example.com/spatial-decoration/themes/packages/stellar-orbit-v4.zip",
-        "sizeBytes": 44136578,
-        "sha256": "6b6362844d0b807ab23c1c160e5d078c9f3ddaee9b6dfa9c0e2c70a1684b973b",
-        "backgroundType": "video",
-        "bundled": true,
-        "trackCount": 4,
-        "sortOrder": 4
-      }
-    ]
-  }
-  
+        {
+          "id": "avc-720p30",
+          "label": "720p · 30 fps",
+          "codec": "avc",
+          "container": "mp4",
+          "width": 1280,
+          "height": 720,
+          "frameRate": 30,
+          "bitrateKbps": 606,
+          "downloadUrl": "https://github.com/mitkimi-io/spatial-decoration-web/releases/download/Theme/c03e1e9a-80eb-433a-a37d-f87e0e166177-v2-720p30.zip",
+          "sizeBytes": 65575399,
+          "sha256": "eb6a16622aca99b21998d2c5f2d40261be06018cddacb0ca079cc91489d20437"
+        }
+      ],
+      "backgroundType": "video",
+      "isPublic": true,
+      "bundled": true,
+      "trackCount": 5,
+      "sortOrder": 2
+    }
+  ]
+}
