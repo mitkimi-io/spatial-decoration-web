@@ -1,4 +1,4 @@
-const DEV_API_ORIGIN = "http://192.168.75.124:3000/api";
+const DEV_API_ORIGIN = "http://10.1.5.243:3000/api";
 const PROD_API_ORIGIN = "https://vt.mitkimi.com/api";
 
 /** Absolute API origin. Development server vs production static build. */
@@ -8,7 +8,7 @@ export function getApiOrigin(): string {
 
 /**
  * Join a site path onto the API origin.
- * `/themes/a/cover.jpg` → `http://192.168.75.124:3000/api/themes/a/cover.jpg` in development.
+ * `/themes/a/cover.jpg` → `http://10.1.5.243:3000/api/themes/a/cover.jpg` in development.
  */
 export function resolveApiAssetUrl(path: string): string {
   if (/^https?:\/\//i.test(path)) {

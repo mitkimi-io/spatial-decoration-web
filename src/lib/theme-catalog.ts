@@ -14,12 +14,17 @@ export function serializeThemeEntry(entry: ThemeEntry): ThemeEntry {
   const posterUrl = resolveApiAssetUrl(entry.posterUrl || entry.coverUrl);
   const downloadUrl = resolveApiAssetUrl(entry.downloadUrl);
   const slogan = entry.slogan;
+  const variants = entry.variants?.map((variant) => ({
+    ...variant,
+    downloadUrl: resolveApiAssetUrl(variant.downloadUrl),
+  }));
 
   return {
     ...entry,
     coverUrl,
     posterUrl,
     downloadUrl,
+    ...(variants ? { variants } : {}),
     previewUrl: coverUrl,
     ...(slogan
       ? {

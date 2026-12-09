@@ -7,6 +7,21 @@ export type LocalizedText = {
 /** Background renderer type. Currently only "video" is supported. */
 export type ThemeBackgroundType = "video";
 
+/** Selectable packaged video profile for a theme. */
+export type ThemeVideoVariant = {
+  id: string;
+  label: string;
+  codec: "avc" | "hevc" | "vp9" | "av1";
+  container: "mp4" | "webm" | "mkv";
+  width: number;
+  height: number;
+  frameRate: number;
+  bitrateKbps?: number;
+  downloadUrl: string;
+  sizeBytes: number;
+  sha256: string;
+};
+
 /**
  * Theme catalog entry returned by GET /api/v1/themes.
  * Field names are camelCase and match the Android client contract.
@@ -26,6 +41,8 @@ export type ThemeEntry = {
   sizeBytes: number;
   /** SHA-256 of the theme zip, 64 lowercase hex chars. */
   sha256: string;
+  /** Optional device-selectable packaged video profiles. */
+  variants?: ThemeVideoVariant[];
   backgroundType: ThemeBackgroundType;
   isPublic: boolean;
   bundled?: boolean;
@@ -76,6 +93,22 @@ export function assertThemeEntry(entry: ThemeEntry): void {
   }
   if (typeof entry.isPublic !== "boolean") {
     throw new Error(`ThemeEntry(${entry.id}).isPublic must be a boolean`);
+  }
+  for (const variant of entry.variants ?? []) {
+    if (!variant.id || !variant.downloadUrl) {
+      throw new Error(`ThemeEntry(${entry.id}) variants require id and downloadUrl`);
+    }
+    if (!Number.isInteger(variant.width) || variant.width < 1 ||
+        !Number.isInteger(variant.height) || variant.height < 1 ||
+        !Number.isFinite(variant.frameRate) || variant.frameRate <= 0) {
+      throw new Error(`ThemeEntry(${entry.id}) variant ${variant.id} has invalid video dimensions`);
+    }
+    if (!Number.isInteger(variant.sizeBytes) || variant.sizeBytes < 0) {
+      throw new Error(`ThemeEntry(${entry.id}) variant ${variant.id} has invalid sizeBytes`);
+    }
+    if (!SHA256_HEX.test(variant.sha256)) {
+      throw new Error(`ThemeEntry(${entry.id}) variant ${variant.id} has invalid SHA-256`);
+    }
   }
 }
 
